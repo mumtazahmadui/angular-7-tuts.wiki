@@ -16,9 +16,11 @@
                                     
  ng generate component footer  
                                     
- ng generate component page-not-found```
+ ng generate component page-not-found
+```
 
 # Components of Courses module:
+
 ```
 ng generate component courses/course-featured 
                                     
