@@ -24,14 +24,18 @@
 ```
 ng generate component courses/course-featured 
                                     
- ng generate component courses/course-list
+ng generate component courses/course-list
                                     
- ng generate component courses/course-detail
+ng generate component courses/course-detail
                                     
- ng generate component courses/course-recent
+ng generate component courses/course-recent
                                     
- ng generate component courses/course-categories
+ng generate component courses/course-categories
 ```
+
+# SERVICE FOR COURSE MODULE
+
+```ng generate service courses/courses```
 
 
 
